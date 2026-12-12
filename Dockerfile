@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL org.opencontainers.image.title="logrotate" \
       org.opencontainers.image.description="Side-car container that crawls for log files and rotates them with logrotate" \
       org.opencontainers.image.authors="Asier Zunzunegui" \
